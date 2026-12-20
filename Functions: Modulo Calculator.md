@@ -11,9 +11,19 @@ To write a Python program that defines a function which accepts two values and r
 5. Call the `result` function with the user-provided values.
 
 ## 🧾 Program
+```
+def result(a, b):
+    print("Modulo:", a % b)
 
-Add code Here
+a = int(input("Enter first integer: "))
+b = int(input("Enter second integer: "))
 
+result(a, b)
+```
 ## Output
-
+```
+Enter first integer: 17
+Enter second integer: 5
+Modulo: 2
+```
 ## Result
