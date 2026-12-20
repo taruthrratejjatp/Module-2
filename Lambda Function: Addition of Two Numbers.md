@@ -24,3 +24,4 @@ Enter second integer: 8
 Sum: 20
 ```
 ## Result
+write a Python program that defines a **lambda function** which takes two arguments `a` and `b`, and returns their sum is successfully completed
