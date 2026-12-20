@@ -27,3 +27,4 @@ Enter second integer: 5
 Modulo: 2
 ```
 ## Result
+write a Python program that defines a function which accepts two values and returns their **modulo** using the `%` operator is successfully completed
