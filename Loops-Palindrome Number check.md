@@ -39,3 +39,4 @@ Enter a number: 123
 123 is not a palindrome.
 ```
 ## Result
+write a Python program that checks whether a given number is a **palindrome** using loop is successfully completed
