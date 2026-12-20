@@ -49,4 +49,4 @@ Enter the number of rows: 5
 1 4 6 4 1
 ```
 ## Result
-
+write a Python program that generates **Pascal's Triangle** using numbers. The number of rows is accepted from the user is successfully comppleted
